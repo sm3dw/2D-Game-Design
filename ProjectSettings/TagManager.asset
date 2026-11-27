@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Slot
+  - Shield
+  - Blade
+  - Hat
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - char
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1169087395
+    locked: 0
+  - name: Mirror
+    uniqueID: 33498919
+    locked: 0
+  - name: MirrorWorld
+    uniqueID: 1272979309
+    locked: 0
+  - name: Foreground
+    uniqueID: 3979556349
+    locked: 0
+  - name: hotbar
+    uniqueID: 1244446605
+    locked: 0
+  - name: Menus
+    uniqueID: 2850987021
+    locked: 0
+  m_RenderingLayers:
+  - Default

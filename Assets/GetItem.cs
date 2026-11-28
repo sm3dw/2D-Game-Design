@@ -8,10 +8,10 @@ public class GetItem : MonoBehaviour
     public GameObject bladeItem;
     public GameObject shieldItem;
     public GameObject mirrorSolvedItem;
-    public GameObject frameMessage;
-    public GameObject hatMessage;
-    public GameObject bladeMessage;
-    public GameObject shieldMessage;
+
+
+    public DialogTigger itemMessage;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -38,20 +38,25 @@ public class GetItem : MonoBehaviour
         {
             case "hat":
                 hatItem.SetActive(true);
-                hatMessage.SetActive(true);
+               
+                itemMessage.StartDialogue(); //triggers message to inform player
+
                 break;
             case "frame":
                 frameItem.SetActive(true);
-                frameMessage.SetActive(true);
+
+                itemMessage.StartDialogue(); //triggers message to inform player
                 break;
             case "blade":
                 bladeItem.SetActive(true);
-                bladeMessage.SetActive(true);
+
+                itemMessage.StartDialogue(); //triggers message to inform player
 
                 break;
             case "shield":
                 shieldItem.SetActive(true);
-                shieldMessage.SetActive(true);
+
+                itemMessage.StartDialogue(); //triggers message to inform player
 
                 break;
         }

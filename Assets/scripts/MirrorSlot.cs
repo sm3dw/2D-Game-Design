@@ -20,7 +20,7 @@ public class MirrorSlot : MonoBehaviour
     {
         if(other.name==itemHitbox.name)
         {
-            dragItem.transform.position = transform.position;
+            dragItem.transform.position = transform.position; //snapping mechanism
             //GetComponent<Collider2D>().enabled = false; //turns off collider when mirror piece snaps into place
         }
     }

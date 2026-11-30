@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class DialogTigger : MonoBehaviour
+public class DialogTrigger : MonoBehaviour
 {
     public Message[] messages;
 

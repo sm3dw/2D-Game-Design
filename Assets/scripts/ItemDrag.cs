@@ -17,11 +17,11 @@ public class ItemDrag : MonoBehaviour
     {
         if(posUpdate==true)
         {
-            Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+            Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition); //regular dragging
             mousePosition.z = 0;
             transform.position = mousePosition;
         }
-        if(itemid>1 && posUpdate==false && transform.position==slot.transform.position)
+        if(itemid>1 && posUpdate==false && transform.position==slot.transform.position) //if item is in their slot
         {
             itemid = 0;
             complete = true;
@@ -35,7 +35,7 @@ public class ItemDrag : MonoBehaviour
         }
         if(itemid>1)
         {
-            posUpdate = !posUpdate;
+            posUpdate = !posUpdate; //toggles on/off item drag
         }
     }
 

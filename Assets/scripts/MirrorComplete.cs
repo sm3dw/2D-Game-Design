@@ -12,7 +12,7 @@ public class MirrorComplete : MonoBehaviour
     public GameObject shieldItem;
     public GameObject bladeItem;
 
-    public DialogTigger itemMessage;
+    public DialogTrigger itemMessage;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

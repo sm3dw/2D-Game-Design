@@ -10,20 +10,14 @@ public class GetItem : MonoBehaviour
     public GameObject mirrorSolvedItem;
 
 
-    public DialogTigger itemMessage;
+    public DialogTrigger itemMessage;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         Physics2D.queriesHitTriggers = true;
-        /*magnifyingGlassItem = GameObject.Find("magnifyingGlass_0");
-        frameItem = GameObject.Find("frame_0");
-        Debug.Log(frameItem.name);
-        hatItem = GameObject.Find("hat_0");
-        bladeItem = GameObject.Find("blade_0");
-        shieldItem = GameObject.Find("shield_0");
-        mirrorSolvedItem = GameObject.Find("mirrorSolved_0");*/
+
     }
 
     // Update is called once per frame
@@ -59,6 +53,7 @@ public class GetItem : MonoBehaviour
                 itemMessage.StartDialogue(); //triggers message to inform player
 
                 break;
+
         }
         Destroy(gameObject);
     }

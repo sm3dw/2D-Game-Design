@@ -45,9 +45,6 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: Background
-    uniqueID: 1169087395
-    locked: 0
   - name: Mirror
     uniqueID: 33498919
     locked: 0

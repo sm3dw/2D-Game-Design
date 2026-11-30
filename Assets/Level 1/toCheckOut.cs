@@ -8,6 +8,8 @@ public class ToCheckOut : MonoBehaviour
     public GameObject pumpkinItem;
     public GameObject balloonsItem;
 
+    public GameObject nextButton;
+
     public DialogTrigger itemMessage;
 
     public bool sceneFinish = false;
@@ -25,11 +27,12 @@ public class ToCheckOut : MonoBehaviour
         if (sceneFinish == false 
             && batstreamersItem.activeSelf == true 
             && balloonsItem.activeSelf == true 
-            && pumpkinItem.activeSelf == true){
+            && pumpkinItem.activeSelf == true){ //if hotbar items are activiated,
 
-                itemMessage.StartDialogue();
-                sceneFinish = true;
-                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+                itemMessage.StartDialogue(); //update message
+                sceneFinish = true; //for the if statement
+
+                nextButton.SetActive(true); //activite to shelf checkout button
 
 
             }

@@ -30,7 +30,8 @@ public class VampireFound : MonoBehaviour
     {
         if(mirrorWasActivied==true) //if the mirror was once activited, vampire can still be found, even if mirrorItem isnt currently active
         {
-            winScreen.SetActive(true);
+            //winScreen.SetActive(true);
+           DialogTrigger.StartDialogue(); //enable win message
         }
     }
 }

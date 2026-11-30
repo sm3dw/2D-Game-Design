@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: dc863420d32e4684c9e5ae1f8b4a29e7
+guid: 53c6e7e8b93d6cd409b389cc220b37a5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7932285569689389402
-    second: ScannerSketch_0
+      213: 4397987097416800638
+    second: ScannerSketch 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,7 +126,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ScannerSketch_0
+      name: ScannerSketch 1_0
       rect:
         serializedVersion: 2
         x: 0
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a590b46d2b3251e60800000000000000
-      internalID: 7932285569689389402
+      spriteID: e79974ca6f9c80d30800000000000000
+      internalID: 4397987097416800638
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ScannerSketch_0: 7932285569689389402
+      ScannerSketch 1_0: 4397987097416800638
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

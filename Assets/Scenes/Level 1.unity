@@ -137,7 +137,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &26937017
 RectTransform:
   m_ObjectHideFlags: 0
@@ -407,7 +407,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
   m_SortingLayer: 4
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4950948998388190553, guid: 72560743a9147dd4f8dc490140760a6b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -591,6 +591,7 @@ MonoBehaviour:
   batstreamersItem: {fileID: 370014390}
   pumpkinItem: {fileID: 1368028147}
   balloonsItem: {fileID: 953362055}
+  nextButton: {fileID: 26937016}
   itemMessage: {fileID: 479814561}
   sceneFinish: 0
 --- !u!114 &479814563
@@ -1199,7 +1200,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
   m_SortingLayer: 4
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5700121944365474537, guid: 6142f7846a94dcc46be17c2f0b1343fb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1789,7 +1790,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
   m_SortingLayer: 4
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1830452336257988794, guid: b8ede2fd913527449b1d5afa8d5c4a5a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1973,7 +1974,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
   m_SortingLayer: 4
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4108320546373388523, guid: b95603535c0d9ea4fbbf052f65c4f5ed, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

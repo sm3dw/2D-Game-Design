@@ -216,7 +216,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -315410947
-  m_SortingLayer: 4
+  m_SortingLayer: 3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7977889182160781278, guid: 0f7b872c9b2478a44ab37f7b03f0f506, type: 3}
@@ -343,7 +343,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -315410947
-  m_SortingLayer: 4
+  m_SortingLayer: 3
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
@@ -498,7 +498,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5874307833509263977, guid: 05feb1cced0024703bbf5776d41bc627, type: 3}
@@ -617,25 +617,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 6.4, y: 2.74}
   m_EdgeRadius: 0
---- !u!114 &319828210
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4909940772965981896}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9c137af4f04ea4ef48e0ee72d61f7722, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GetItem
-  magnifyingGlassItem: {fileID: 1258877415}
-  frameItem: {fileID: 2141033066}
-  hatItem: {fileID: 2007184980}
-  bladeItem: {fileID: 1697850902}
-  shieldItem: {fileID: 1921570099}
-  mirrorSolvedItem: {fileID: 693382230}
-  itemMessage: {fileID: 9037862655251512531}
 --- !u!1 &386513900
 GameObject:
   m_ObjectHideFlags: 0
@@ -720,8 +701,8 @@ SpriteMask:
   m_MaskAlphaCutoff: 0.2
   m_FrontSortingLayerID: 1272979309
   m_BackSortingLayerID: 1272979309
-  m_FrontSortingLayer: 3
-  m_BackSortingLayer: 3
+  m_FrontSortingLayer: 2
+  m_BackSortingLayer: 2
   m_FrontSortingOrder: 1
   m_BackSortingOrder: -1
   m_IsCustomRangeActive: 1
@@ -944,7 +925,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3662683508098385634, guid: 05feb1cced0024703bbf5776d41bc627, type: 3}
@@ -1318,7 +1299,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4827318889409340926, guid: 857e320ae1f3caa41bd24d1b9c0de2d3, type: 3}
@@ -1717,7 +1698,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 33498919
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 15
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2951802150405364340, guid: 2b4df813477fd1140a73a4c419e35b03, type: 3}
@@ -1997,7 +1978,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7572219838651585057, guid: a438ae58e9e62574088adf30bebc33a0, type: 3}
@@ -2116,7 +2097,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 0, y: 13.063004}
+  m_AnchoredPosition: {x: 0, y: 13.062988}
   m_SizeDelta: {x: -409.0534, y: 26.1264}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1278815413
@@ -2249,7 +2230,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1272979309
-  m_SortingLayer: 3
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 1
   m_Sprite: {fileID: 1701601306423330698, guid: 67ba9b1d908ee464aa76270c33942aae, type: 3}
@@ -2419,7 +2400,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1272979309
-  m_SortingLayer: 3
+  m_SortingLayer: 2
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1241376137682459031, guid: 0e083c67f412100458c03109cac46d80, type: 3}
@@ -2601,7 +2582,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -315410947
-  m_SortingLayer: 4
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -81613317354701963, guid: 8fd4a5880859efe478a198382d63e192, type: 3}
@@ -2700,7 +2681,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8694576522761170104, guid: 614dc86a0d6a544d38d6732c561a4e68, type: 3}
@@ -2829,7 +2810,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4091000386239383456, guid: 283ccf8867f9e2b409c23d6087984087, type: 3}
@@ -3049,25 +3030,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 7.43, y: 9.32}
   m_EdgeRadius: 0
---- !u!114 &1788755013
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3488357215349155942}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9c137af4f04ea4ef48e0ee72d61f7722, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GetItem
-  magnifyingGlassItem: {fileID: 1258877415}
-  frameItem: {fileID: 2141033066}
-  hatItem: {fileID: 2007184980}
-  bladeItem: {fileID: 1697850902}
-  shieldItem: {fileID: 1921570099}
-  mirrorSolvedItem: {fileID: 693382230}
-  itemMessage: {fileID: 6259074820830635914}
 --- !u!1 &1812393542
 GameObject:
   m_ObjectHideFlags: 0
@@ -3146,7 +3108,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 33498919
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
@@ -3285,7 +3247,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2489651814082575188, guid: 05feb1cced0024703bbf5776d41bc627, type: 3}
@@ -3358,44 +3320,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 5.25, y: 7.51}
   m_EdgeRadius: 0
---- !u!114 &1826436536
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9142978466285237630}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9c137af4f04ea4ef48e0ee72d61f7722, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GetItem
-  magnifyingGlassItem: {fileID: 1258877415}
-  frameItem: {fileID: 2141033066}
-  hatItem: {fileID: 2007184980}
-  bladeItem: {fileID: 1697850902}
-  shieldItem: {fileID: 1921570099}
-  mirrorSolvedItem: {fileID: 693382230}
-  itemMessage: {fileID: 9142978466285237631}
---- !u!114 &1839403204
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 409978317369272027}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9c137af4f04ea4ef48e0ee72d61f7722, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GetItem
-  magnifyingGlassItem: {fileID: 1258877415}
-  frameItem: {fileID: 2141033066}
-  hatItem: {fileID: 2007184980}
-  bladeItem: {fileID: 1697850902}
-  shieldItem: {fileID: 1921570099}
-  mirrorSolvedItem: {fileID: 693382230}
-  itemMessage: {fileID: 5774716119751892404}
 --- !u!61 &1839403205
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3591,7 +3515,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2389193319765324094, guid: b1594a95c56b83748911862e41b48027, type: 3}
@@ -3754,7 +3678,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1901183551248748043, guid: 150281e4e7b825743b8b075fc871c023, type: 3}
@@ -3917,7 +3841,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2951802150405364340, guid: 2b4df813477fd1140a73a4c419e35b03, type: 3}
@@ -4033,8 +3957,8 @@ GameObject:
   - component: {fileID: 5774716119751892403}
   - component: {fileID: 5761521026023017697}
   - component: {fileID: 1839403205}
-  - component: {fileID: 1839403204}
   - component: {fileID: 5774716119751892404}
+  - component: {fileID: 5774716119751892405}
   m_Layer: 3
   m_Name: hat
   m_TagString: Untagged
@@ -4106,8 +4030,8 @@ GameObject:
   - component: {fileID: 4790714922552749126}
   - component: {fileID: 6259074820830635913}
   - component: {fileID: 1788755012}
-  - component: {fileID: 1788755013}
   - component: {fileID: 6259074820830635914}
+  - component: {fileID: 6259074820830635915}
   m_Layer: 3
   m_Name: frame
   m_TagString: Untagged
@@ -4161,7 +4085,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 993228239289243942, guid: 77d1a5062b058284d9532a5944885d05, type: 3}
@@ -4220,7 +4144,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1901183551248748043, guid: 150281e4e7b825743b8b075fc871c023, type: 3}
@@ -4572,8 +4496,8 @@ GameObject:
   - component: {fileID: 9037862655251512530}
   - component: {fileID: 8904186753645791713}
   - component: {fileID: 319828209}
-  - component: {fileID: 319828210}
   - component: {fileID: 9037862655251512531}
+  - component: {fileID: 9037862655251512532}
   m_Layer: 3
   m_Name: blade
   m_TagString: Untagged
@@ -4627,7 +4551,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -315410947
-  m_SortingLayer: 4
+  m_SortingLayer: 3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1901183551248748043, guid: 150281e4e7b825743b8b075fc871c023, type: 3}
@@ -4669,6 +4593,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogTigger
   messages:
   - message: you got a hat
+--- !u!114 &5774716119751892405
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 409978317369272027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47983c4454d58464490d90d4f96ecee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GetItem
+  magnifyingGlassItem: {fileID: 0}
+  frameItem: {fileID: 0}
+  hatItem: {fileID: 2007184980}
+  bladeItem: {fileID: 0}
+  shieldItem: {fileID: 0}
+  mirrorSolvedItem: {fileID: 0}
+  itemMessage: {fileID: 5774716119751892404}
 --- !u!1 &6155209247076614764
 GameObject:
   m_ObjectHideFlags: 0
@@ -4735,7 +4678,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -315410947
-  m_SortingLayer: 4
+  m_SortingLayer: 3
   m_SortingOrder: 2
   m_MaskInteraction: 2
   m_Sprite: {fileID: -2951802150405364340, guid: 2b4df813477fd1140a73a4c419e35b03, type: 3}
@@ -4762,6 +4705,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogTigger
   messages:
   - message: You got a frame
+--- !u!114 &6259074820830635915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3488357215349155942}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47983c4454d58464490d90d4f96ecee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GetItem
+  magnifyingGlassItem: {fileID: 0}
+  frameItem: {fileID: 2141033066}
+  hatItem: {fileID: 0}
+  bladeItem: {fileID: 0}
+  shieldItem: {fileID: 0}
+  mirrorSolvedItem: {fileID: 0}
+  itemMessage: {fileID: 6259074820830635914}
 --- !u!212 &6997133784728020063
 SpriteRenderer:
   serializedVersion: 2
@@ -4808,7 +4770,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -315410947
-  m_SortingLayer: 4
+  m_SortingLayer: 3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2389193319765324094, guid: b1594a95c56b83748911862e41b48027, type: 3}
@@ -4867,7 +4829,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2389193319765324094, guid: b1594a95c56b83748911862e41b48027, type: 3}
@@ -5231,7 +5193,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -315410947
-  m_SortingLayer: 4
+  m_SortingLayer: 3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 993228239289243942, guid: 77d1a5062b058284d9532a5944885d05, type: 3}
@@ -5290,7 +5252,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -315410947
-  m_SortingLayer: 4
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3284657183931393634, guid: 05feb1cced0024703bbf5776d41bc627, type: 3}
@@ -5310,7 +5272,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6155209247076614764}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2aee5adeb2ba73749ad3eb95e96c461e, type: 3}
   m_Name: 
@@ -5363,7 +5325,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1244446605
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2951802150405364340, guid: 2b4df813477fd1140a73a4c419e35b03, type: 3}
@@ -5405,6 +5367,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogTigger
   messages:
   - message: You got a blade
+--- !u!114 &9037862655251512532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4909940772965981896}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47983c4454d58464490d90d4f96ecee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GetItem
+  magnifyingGlassItem: {fileID: 0}
+  frameItem: {fileID: 0}
+  hatItem: {fileID: 0}
+  bladeItem: {fileID: 1697850902}
+  shieldItem: {fileID: 0}
+  mirrorSolvedItem: {fileID: 0}
+  itemMessage: {fileID: 9037862655251512531}
 --- !u!1 &9142978466285237630
 GameObject:
   m_ObjectHideFlags: 0
@@ -5416,8 +5397,8 @@ GameObject:
   - component: {fileID: 3946246072734477962}
   - component: {fileID: 6997133784728020063}
   - component: {fileID: 1826436535}
-  - component: {fileID: 1826436536}
   - component: {fileID: 9142978466285237631}
+  - component: {fileID: 9142978466285237632}
   m_Layer: 3
   m_Name: shield
   m_TagString: Untagged
@@ -5439,6 +5420,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogTigger
   messages:
   - message: you got a shield
+--- !u!114 &9142978466285237632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9142978466285237630}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47983c4454d58464490d90d4f96ecee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GetItem
+  magnifyingGlassItem: {fileID: 0}
+  frameItem: {fileID: 0}
+  hatItem: {fileID: 0}
+  bladeItem: {fileID: 0}
+  shieldItem: {fileID: 1921570099}
+  mirrorSolvedItem: {fileID: 0}
+  itemMessage: {fileID: 9142978466285237631}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

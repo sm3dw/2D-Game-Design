@@ -9,6 +9,8 @@ public class UseItemLevelOne : MonoBehaviour
     public GameObject batstreamersItem;
     public GameObject pumpkinItem;
 
+    public GameObject magnifyingGlass;
+
     //public DialogTrigger itemMessage;
 
 
@@ -29,7 +31,7 @@ public class UseItemLevelOne : MonoBehaviour
         switch(gameObject.name)
         {
              case "shoppingListItem":
-                shoppingListZoomed.SetActive(!shoppingListZoomed.activeSelf);
+                shoppingListZoomed.SetActive(!shoppingListZoomed.activeSelf); //toggles on and off shopping list
 
                 break;
 
@@ -47,6 +49,10 @@ public class UseItemLevelOne : MonoBehaviour
             case "pumpkin":
                 pumpkinItem.SetActive(true);
                 Destroy(gameObject);
+                break;
+
+            case "magnifyingGlassItem":
+                magnifyingGlass.SetActive(true);
                 break;
 
         }

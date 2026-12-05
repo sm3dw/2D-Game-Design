@@ -1251,6 +1251,7 @@ MonoBehaviour:
   balloonsItem: {fileID: 0}
   batstreamersItem: {fileID: 370014390}
   pumpkinItem: {fileID: 0}
+  magnifyingGlass: {fileID: 0}
 --- !u!1 &731327104
 GameObject:
   m_ObjectHideFlags: 0
@@ -1283,7 +1284,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1278815412}
-  - {fileID: 1304761312}
   m_Father: {fileID: 817508600}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1743,6 +1743,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1013476326}
+  - {fileID: 1304761312}
   m_Father: {fileID: 731327105}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1957,6 +1958,7 @@ MonoBehaviour:
   balloonsItem: {fileID: 0}
   batstreamersItem: {fileID: 0}
   pumpkinItem: {fileID: 1368028147}
+  magnifyingGlass: {fileID: 0}
 --- !u!1 &1304761311
 GameObject:
   m_ObjectHideFlags: 0
@@ -1989,11 +1991,11 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1580979674}
-  m_Father: {fileID: 731327105}
+  m_Father: {fileID: 1278815412}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 115.46997, y: -218.18001}
+  m_AnchoredPosition: {x: 115.46997, y: 1.2}
   m_SizeDelta: {x: 160, y: 26.123}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1304761313
@@ -2524,6 +2526,7 @@ MonoBehaviour:
   balloonsItem: {fileID: 0}
   batstreamersItem: {fileID: 0}
   pumpkinItem: {fileID: 0}
+  magnifyingGlass: {fileID: 0}
 --- !u!61 &1580471983
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3005,6 +3008,7 @@ MonoBehaviour:
   balloonsItem: {fileID: 953362055}
   batstreamersItem: {fileID: 0}
   pumpkinItem: {fileID: 0}
+  magnifyingGlass: {fileID: 0}
 --- !u!1 &1764641466
 GameObject:
   m_ObjectHideFlags: 0

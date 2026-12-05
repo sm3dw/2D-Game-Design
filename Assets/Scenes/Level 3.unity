@@ -1797,8 +1797,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: TES TES TESt test test test TES TES TESt test test testTES TES TESt test
-    test testTES TES TESt test test testTES TES TESt test test test
+  m_Text: At the party, time to find this vampire.
 --- !u!222 &1013476328
 CanvasRenderer:
   m_ObjectHideFlags: 0

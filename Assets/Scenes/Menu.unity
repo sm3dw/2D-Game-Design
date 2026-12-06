@@ -765,7 +765,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Doing prep for a party and finding a vampire
+  m_Text: Life of a Collage Vampire Hunter
 --- !u!222 &2076560085
 CanvasRenderer:
   m_ObjectHideFlags: 0

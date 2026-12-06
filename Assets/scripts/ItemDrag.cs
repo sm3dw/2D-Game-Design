@@ -26,6 +26,8 @@ public class ItemDrag : MonoBehaviour
         {
             itemid = 0; //cannot click and drag anymore
             complete = true;
+
+            GetComponent<Collider2D>().enabled = false;// turns off colider if they are in their slot
         }
     }
     void OnMouseDown()

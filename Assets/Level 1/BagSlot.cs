@@ -23,6 +23,7 @@ public class BagSlot : MonoBehaviour
     
         if (scanItems.ballScan == true && other.name =="balloonsItems"){ //if item is scanned 
             other.transform.position = transform.position; //snapping mechanism, snaps into the bag
+            //other.GetComponent<Collider2D>().enabled = false; // turns off collider
 
         }
 

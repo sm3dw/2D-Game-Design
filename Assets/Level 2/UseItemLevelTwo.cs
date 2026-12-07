@@ -69,6 +69,7 @@ public class UseItemLevelTwo : MonoBehaviour
             case "bowlFilledItem":
 
                 bowlFilledZoomed.SetActive(true);
+                Destroy(gameObject);
 
                 break;
 

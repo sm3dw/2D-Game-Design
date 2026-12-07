@@ -13,13 +13,14 @@ public class DialogManager : MonoBehaviour  //, IPointerClickHandler
     public GameObject textBubble;
     public GameObject textBubble1;
 
-    public GameObject collider;
 
     Message[] currentMessages;
     //Actor[] currentActors;
     int activeMessage = 0;
 
     public bool isActive = false;
+    public bool conversation;
+
     
     public void OpenDialogue(Message[] messages)
     {
@@ -30,7 +31,11 @@ public class DialogManager : MonoBehaviour  //, IPointerClickHandler
         isActive = true;
         Debug.Log("Started contersations, Loaded messages: " + messages.Length);
         DisplaymMessage();
+
+        //if (interactive == true){ //for level 1.5 the dialog is just max talking to themselves, not interactive
         GetComponent<Collider2D>().enabled = true;// turns on collider to click next message
+        //}
+        
 
     }
 
@@ -42,18 +47,26 @@ public class DialogManager : MonoBehaviour  //, IPointerClickHandler
         Message messageToDisplay = currentMessages[activeMessage]; //get the first message in the array
         int currentActorID =  messageToDisplay.actorID;
 
-        if (currentActorID == 0){
+        if (conversation == true){ //if max is talking to somebody, need to use connect another text bubble
+
+            if (currentActorID == 0){
             messageText.text = messageToDisplay.message; //send it to messageText max's dialog
             textBubble.SetActive(true);
             textBubble1.SetActive(false);
             
+            }
+
+            if (currentActorID == 1){
+                messageText1.text = messageToDisplay.message; //send it to messageText cashier's dialog
+                textBubble1.SetActive(true);
+                textBubble.SetActive(false);
+            }
+        }
+        else { // max is talking to themselves/player
+            messageText.text = messageToDisplay.message; 
+            textBubble.SetActive(true); //only need one text buble
         }
 
-        if (currentActorID == 1){
-            messageText1.text = messageToDisplay.message; //send it to messageText cashier's dialog
-            textBubble1.SetActive(true);
-            textBubble.SetActive(false);
-        }
     }
 
     public void NextMessage()
@@ -72,7 +85,11 @@ public class DialogManager : MonoBehaviour  //, IPointerClickHandler
             //close text bubble
             isActive = false;
             textBubble.SetActive(false);
-            textBubble1.SetActive(false);
+
+            if (conversation == true){
+                textBubble1.SetActive(false);
+            }
+            
         }
     }
 

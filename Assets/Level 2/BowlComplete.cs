@@ -16,11 +16,16 @@ public class BowlComplete : MonoBehaviour
     public GameObject ovenSlot;
     public bool clearHotbar;
 
-    public DialogTrigger itemMessage;
+
+
+    //public DialogTrigger itemMessage;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+       
+
+        
         
     }
 
@@ -28,13 +33,13 @@ public class BowlComplete : MonoBehaviour
     void Update()
     {
         if(bowl.activeSelf == true && eggs.complete == true && flour.complete == true && garlic.complete == true)
-        {
+        { //if ingriednents are in the bowl
 
             bowlFilledItem.SetActive(true);
             ovenSlot.SetActive(true);
 
             clearHotbar = true;
-            itemMessage.StartDialogue(); //informs the player that they made the batter
+            //itemMessage.StartDialogue(); //informs the player that they made the batter
 
             //turns off ingriedents that made the batter (zoomed)
             bowl.SetActive(false);

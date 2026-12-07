@@ -6,7 +6,7 @@ public class LevelFinish : MonoBehaviour
     public ItemDrag bowlFilledZoomed;
 
     public GameObject nextButton;
-    public DialogTrigger itemMessage;
+    public DialogTrigger outroDialog;
 
     public bool levelFinished;
 
@@ -22,7 +22,7 @@ public class LevelFinish : MonoBehaviour
 
         if (bowlFilledZoomed.complete == true && levelFinished == false){
 
-            itemMessage.StartDialogue();
+            outroDialog.StartDialogue();
             nextButton.SetActive(true);
 
             levelFinished = true;

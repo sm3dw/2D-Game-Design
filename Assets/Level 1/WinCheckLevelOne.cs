@@ -13,8 +13,6 @@ public class WinCheckLevelOne : MonoBehaviour
 
     public GameObject nextButton;
 
-    public DialogTrigger itemMessage;
-
     public bool itemsCollected = false;
     public bool itemsScanned = false;
     public bool levelFinish = false;
@@ -50,18 +48,11 @@ public class WinCheckLevelOne : MonoBehaviour
             levelFinish = true;
             nextButton.SetActive(true); //turn next level button on
 
-            itemMessage.StartDialogue();
+            //itemMessage.StartDialogue();
         }
 
 
     }
 
-    public void winCheck(){
-        // if(batstreamersItem.activeSelf == true && balloonsItem.activeSelf == true && pumpkinItem.activeSelf == true){
-            
-        //     itemsCollected = true; 
-        //     itemMessage.StartDialogue();
-        //     SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
-        // }
-    }
+
 }

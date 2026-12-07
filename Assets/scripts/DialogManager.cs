@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class DialogManager : MonoBehaviour, IPointerClickHandler
+public class DialogManager : MonoBehaviour  //, IPointerClickHandler
 {
 
     public Text messageText;
@@ -13,22 +13,25 @@ public class DialogManager : MonoBehaviour, IPointerClickHandler
     public GameObject textBubble;
     public GameObject textBubble1;
 
+    public GameObject collider;
+
     Message[] currentMessages;
-    Actor[] currentActors;
+    //Actor[] currentActors;
     int activeMessage = 0;
 
-    public static bool isActive = false;
+    public bool isActive = false;
     
     public void OpenDialogue(Message[] messages)
     {
         currentMessages = messages;
-        //currentActors = actors;
         activeMessage = 0;
 
 
         isActive = true;
         Debug.Log("Started contersations, Loaded messages: " + messages.Length);
         DisplaymMessage();
+        GetComponent<Collider2D>().enabled = true;// turns on collider to click next message
+
     }
 
     void DisplaymMessage()
@@ -42,12 +45,14 @@ public class DialogManager : MonoBehaviour, IPointerClickHandler
         if (currentActorID == 0){
             messageText.text = messageToDisplay.message; //send it to messageText max's dialog
             textBubble.SetActive(true);
+            textBubble1.SetActive(false);
             
         }
 
         if (currentActorID == 1){
-            messageText1.text = messageToDisplay.message; //send it to messageText max's dialog
+            messageText1.text = messageToDisplay.message; //send it to messageText cashier's dialog
             textBubble1.SetActive(true);
+            textBubble.SetActive(false);
         }
     }
 
@@ -61,6 +66,8 @@ public class DialogManager : MonoBehaviour, IPointerClickHandler
         else
         {
             Debug.Log("Conversation ended");
+
+            GetComponent<Collider2D>().enabled = false;// turns off collider to click next message
 
             //close text bubble
             isActive = false;
@@ -84,7 +91,7 @@ public class DialogManager : MonoBehaviour, IPointerClickHandler
         }
     }
 
-    public void OnPointerClick(PointerEventData eventData)
+    void OnMouseDown()
     {
         NextMessage(); //if player clicks on text bubble, next message
     }

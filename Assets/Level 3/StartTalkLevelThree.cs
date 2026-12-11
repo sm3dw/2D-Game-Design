@@ -8,6 +8,9 @@ public class StartTalkLevelThree : MonoBehaviour
     public DialogManager dialogManager;
     public DialogTrigger dialogTrigger;
 
+    public GameObject frame;
+    public GameObject blade;
+
 
     //public LevelFinish levelFinish;
 
@@ -35,11 +38,15 @@ public class StartTalkLevelThree : MonoBehaviour
                     break;
 
                 case "MonaLisa":
-                    dialogTrigger.StartDialogue(); //triggers message to inform player
+                    if (frame != null){ //if the item hasnt been taken, player triggers dialog
+                        dialogTrigger.StartDialogue(); 
+                    }
                     break;
 
                 case "SerialKiller":
-                    dialogTrigger.StartDialogue(); //triggers message to inform player
+                    if (blade != null){ //if the item hasnt been taken, player triggers dialog
+                        dialogTrigger.StartDialogue(); 
+                    }
                     break;
 
                 case "Knight":

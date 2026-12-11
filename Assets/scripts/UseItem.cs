@@ -7,6 +7,7 @@ public class UseItem : MonoBehaviour
     public GameObject mBlade;
     public GameObject mShield;
     public GameObject mHat;
+    public GameObject garlicBreadZoomed;
     public GameObject bg;
     public GameObject vampire;
     public GameObject magnifyingGlass;
@@ -14,6 +15,10 @@ public class UseItem : MonoBehaviour
     public GameObject sSlot;
     public GameObject hSlot;
     public GameObject mirrorItem;
+    public DialogTrigger dialogTrigger;
+    public DialogManager dialogManager;
+
+    public VampireFound VampireFound;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -24,7 +29,7 @@ public class UseItem : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(mFrame.activeSelf==false)
+        if(mFrame != null && mFrame.activeSelf==false) //when framed zoomed is closed, verything is closed
         {
             mBlade.SetActive(false);
             bSlot.SetActive(false);
@@ -71,6 +76,18 @@ public class UseItem : MonoBehaviour
                 mirrorItem.SetActive(true);
                
                 break;
+
+            case 6:
+                garlicBreadZoomed.SetActive(!garlicBreadZoomed.activeSelf);
+
+                if (VampireFound.mirrorWasActivied==false){ //when mirror hasnt been activated, remind the play that they have garlic bread
+                    dialogTrigger.StartDialogue(); //otherwise turn it off because the dialog box stops clicking on the bunny from happening
+                }
+
+                
+
+            break;
+
         }
     }
     void OnMouseUp()

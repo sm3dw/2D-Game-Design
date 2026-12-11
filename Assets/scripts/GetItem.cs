@@ -9,6 +9,7 @@ public class GetItem : MonoBehaviour
     public GameObject shieldItem;
     public GameObject mirrorSolvedItem;
 
+    public DialogManager dialogManager;
 
     public DialogTrigger itemMessage;
 
@@ -28,33 +29,41 @@ public class GetItem : MonoBehaviour
 
     void OnMouseDown()
     {
-        switch(gameObject.name)
-        {
-            case "hat":
-                hatItem.SetActive(true);
-               
-                itemMessage.StartDialogue(); //triggers message to inform player
+        if (dialogManager.isActive == false) { //if dialog on, you cannot click on items
 
-                break;
-            case "frame":
-                frameItem.SetActive(true);
+            switch(gameObject.name)
+            {
+                case "hat":
+                    dialogManager.getItem = gameObject; //gives dialog manager the game objects to activate/deactivate
+                    dialogManager.hotBarItem = hatItem;
+                
+                    itemMessage.StartDialogue(); //triggers message to inform player
 
-                itemMessage.StartDialogue(); //triggers message to inform player
-                break;
-            case "blade":
-                bladeItem.SetActive(true);
+                    break;
+                case "frame":
+                    dialogManager.getItem = gameObject;
+                    dialogManager.hotBarItem = frameItem;
 
-                itemMessage.StartDialogue(); //triggers message to inform player
+                    itemMessage.StartDialogue(); //triggers message to inform player
+                    break;
+                case "blade":
+                    dialogManager.getItem = gameObject;
+                    dialogManager.hotBarItem = bladeItem;
 
-                break;
-            case "shield":
-                shieldItem.SetActive(true);
+                    itemMessage.StartDialogue(); //triggers message to inform player
 
-                itemMessage.StartDialogue(); //triggers message to inform player
+                    break;
+                case "shield":
 
-                break;
+                    dialogManager.getItem = gameObject;
+                    dialogManager.hotBarItem = shieldItem;
 
+                    itemMessage.StartDialogue(); //triggers message to inform player
+
+                    break;
+
+            }
+            //Destroy(gameObject);
         }
-        Destroy(gameObject);
     }
 }

@@ -3,9 +3,9 @@ using UnityEngine;
 public class BowlComplete : MonoBehaviour
 {
     public GameObject bowl;
-    public ItemDrag eggs;
-    public ItemDrag flour;
-    public ItemDrag garlic;
+    public ItemDragLevel2 eggs;
+    public ItemDragLevel2 flour;
+    public ItemDragLevel2 garlic;
 
     public GameObject bowlFilledItem;
     public GameObject eggsItem;
@@ -24,7 +24,6 @@ public class BowlComplete : MonoBehaviour
     void Start()
     {
        
-
         
         
     }

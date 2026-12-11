@@ -3,7 +3,7 @@ using UnityEngine;
 public class LevelFinish : MonoBehaviour
 {
 
-    public ItemDrag bowlFilledZoomed;
+    public ItemDragLevel2 bowlFilledZoomed;
 
     public GameObject nextButton;
     public DialogTrigger outroDialog;

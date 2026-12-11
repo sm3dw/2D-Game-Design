@@ -128,8 +128,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 25769914}
-  - component: {fileID: 25769912}
   - component: {fileID: 25769911}
+  - component: {fileID: 25769915}
   m_Layer: 0
   m_Name: DialogManager
   m_TagString: Untagged
@@ -151,13 +151,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogManager
   messageText: {fileID: 826677387}
   messageText1: {fileID: 0}
-  backgroundBox: {fileID: 0}
   textBubble: {fileID: 1230979685}
   textBubble1: {fileID: 0}
-  collider: {fileID: 25769909}
   isActive: 0
   conversation: 0
---- !u!61 &25769912
+  hotBarItem: {fileID: 0}
+  getItem: {fileID: 0}
+  winScreen: {fileID: 0}
+--- !u!4 &25769914
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 25769909}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.01, y: 0.06, z: 0}
+  m_LocalScale: {x: 17.812517, y: 9.961562, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &25769915
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -191,7 +207,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 5.69, y: 1.25}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -201,23 +217,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.8, y: 10.08}
+  m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!4 &25769914
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 25769909}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.65, y: -1.23612, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &32877973
 GameObject:
   m_ObjectHideFlags: 0
@@ -284,7 +285,7 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 4397987097416800638, guid: 53c6e7e8b93d6cd409b389cc220b37a5, type: 3}
+  m_Sprite: {fileID: -9155275520581837022, guid: 249f9de7c98237049813f7f1c14debf2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -303,8 +304,8 @@ Transform:
   m_GameObject: {fileID: 32877973}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.02, z: 0}
-  m_LocalScale: {x: 0.7253631, y: 0.7253631, z: 0.7253631}
+  m_LocalPosition: {x: 0.031, y: 0.601, z: 0}
+  m_LocalScale: {x: 0.733698, y: 0.733698, z: 0.733698}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -469,7 +470,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4950948998388190553, guid: 72560743a9147dd4f8dc490140760a6b, type: 3}
+  m_Sprite: {fileID: 2006043030917104172, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -488,7 +489,7 @@ Transform:
   m_GameObject: {fileID: 370014390}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.8600004, y: -0.6, z: 0}
+  m_LocalPosition: {x: -2.6400003, y: 0.13999999, z: 0}
   m_LocalScale: {x: 1.7781385, y: 1.8389827, z: 2.4834337}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -510,6 +511,7 @@ MonoBehaviour:
   posUpdate: 0
   slot: {fileID: 399665543}
   complete: 0
+  characterCollider: {fileID: 0}
 --- !u!61 &370014396
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -548,7 +550,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.82, y: 1.03}
+    oldSize: {x: 0.96, y: 1.24}
     newSize: {x: 0.82, y: 1.03}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -571,6 +573,10 @@ MonoBehaviour:
   messages:
   - actorID: 0
     message: I hear vampires love goth stuff like this.
+  dialogManager: {fileID: 25769911}
+  textBubble1: {fileID: 0}
+  messageText1: {fileID: 0}
+  mFrame: {fileID: 0}
 --- !u!1 &399665543
 GameObject:
   m_ObjectHideFlags: 0
@@ -764,7 +770,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: 0.2}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1267,7 +1273,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4950948998388190553, guid: 72560743a9147dd4f8dc490140760a6b, type: 3}
+  m_Sprite: {fileID: 2006043030917104172, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1330,7 +1336,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.82, y: 1.03}
+    oldSize: {x: 0.96, y: 1.24}
     newSize: {x: 0.82, y: 1.03}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -1565,7 +1571,7 @@ Transform:
   m_GameObject: {fileID: 953362055}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3.26, y: -0.68, z: 0}
+  m_LocalPosition: {x: -3.04, y: 0.06, z: 0}
   m_LocalScale: {x: 1.4936064, y: 1.5447146, z: 2.0860426}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1620,7 +1626,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5700121944365474537, guid: 6142f7846a94dcc46be17c2f0b1343fb, type: 3}
+  m_Sprite: {fileID: -291675164169760522, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1646,6 +1652,7 @@ MonoBehaviour:
   posUpdate: 0
   slot: {fileID: 399665543}
   complete: 0
+  characterCollider: {fileID: 0}
 --- !u!61 &953362059
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1684,7 +1691,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1.06}
+    oldSize: {x: 1.03, y: 1.08}
     newSize: {x: 1, y: 1.06}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -1707,6 +1714,10 @@ MonoBehaviour:
   messages:
   - actorID: 0
     message: "Can\u2019t have a party without balloons!"
+  dialogManager: {fileID: 25769911}
+  textBubble1: {fileID: 0}
+  messageText1: {fileID: 0}
+  mFrame: {fileID: 0}
 --- !u!1 &1010142425
 GameObject:
   m_ObjectHideFlags: 0
@@ -1773,7 +1784,7 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: -6170367545631338103, guid: d131c7300d787f246a2f7212650a7606, type: 3}
   m_Color: {r: 1, g: 0.3160377, b: 0.3160377, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1792,8 +1803,8 @@ Transform:
   m_GameObject: {fileID: 1010142425}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.02371542, y: 0.015306138, z: 0}
-  m_LocalScale: {x: 1.0303379, y: 0.8312772, z: 1}
+  m_LocalPosition: {x: -0.0134, y: 0.1846, z: 0}
+  m_LocalScale: {x: 0.28566477, y: 0.35358593, z: 0.24203688}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 427271177}
@@ -1898,7 +1909,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1830452336257988794, guid: b8ede2fd913527449b1d5afa8d5c4a5a, type: 3}
+  m_Sprite: {fileID: 6862381387248759280, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1961,7 +1972,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.46, y: 1.42}
+    oldSize: {x: 1.5, y: 1.45}
     newSize: {x: 1.46, y: 1.42}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -2004,7 +2015,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1304761312
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2227,7 +2238,7 @@ Transform:
   m_GameObject: {fileID: 1368028147}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.8900003, y: -0.52, z: 0}
+  m_LocalPosition: {x: -2.8900003, y: 0.17, z: 0}
   m_LocalScale: {x: 1.2500987, y: 1.2928741, z: 1.7459477}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2282,7 +2293,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1830452336257988794, guid: b8ede2fd913527449b1d5afa8d5c4a5a, type: 3}
+  m_Sprite: {fileID: 6862381387248759280, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2308,6 +2319,7 @@ MonoBehaviour:
   posUpdate: 0
   slot: {fileID: 399665543}
   complete: 0
+  characterCollider: {fileID: 0}
 --- !u!61 &1368028152
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2346,7 +2358,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.46, y: 1.42}
+    oldSize: {x: 1.5, y: 1.45}
     newSize: {x: 1.46, y: 1.42}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -2369,6 +2381,10 @@ MonoBehaviour:
   messages:
   - actorID: 0
     message: A necessity for any Halloween party.
+  dialogManager: {fileID: 25769911}
+  textBubble1: {fileID: 0}
+  messageText1: {fileID: 0}
+  mFrame: {fileID: 0}
 --- !u!1 &1468102719
 GameObject:
   m_ObjectHideFlags: 0
@@ -2999,6 +3015,10 @@ MonoBehaviour:
   messages:
   - actorID: 0
     message: You've made a mirror
+  dialogManager: {fileID: 0}
+  textBubble1: {fileID: 0}
+  messageText1: {fileID: 0}
+  mFrame: {fileID: 0}
 --- !u!1 &1738351410
 GameObject:
   m_ObjectHideFlags: 0
@@ -3067,7 +3087,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5700121944365474537, guid: 6142f7846a94dcc46be17c2f0b1343fb, type: 3}
+  m_Sprite: {fileID: -291675164169760522, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3130,7 +3150,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1.06}
+    oldSize: {x: 1.03, y: 1.08}
     newSize: {x: 1, y: 1.06}
     adaptiveTilingThreshold: 0.5
     drawMode: 0

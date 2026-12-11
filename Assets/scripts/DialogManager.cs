@@ -7,19 +7,19 @@ public class DialogManager : MonoBehaviour  //, IPointerClickHandler
 
     public Text messageText;
     public Text messageText1;
-
-    public RectTransform backgroundBox;
-
     public GameObject textBubble;
     public GameObject textBubble1;
 
 
     Message[] currentMessages;
-    //Actor[] currentActors;
     int activeMessage = 0;
 
     public bool isActive = false;
     public bool conversation;
+
+    public GameObject hotBarItem;
+    public GameObject getItem;
+    public GameObject winScreen;
 
     
     public void OpenDialogue(Message[] messages)
@@ -34,8 +34,7 @@ public class DialogManager : MonoBehaviour  //, IPointerClickHandler
 
         //if (interactive == true){ //for level 1.5 the dialog is just max talking to themselves, not interactive
         GetComponent<Collider2D>().enabled = true;// turns on collider to click next message
-        //}
-        
+        //
 
     }
 
@@ -47,13 +46,12 @@ public class DialogManager : MonoBehaviour  //, IPointerClickHandler
         Message messageToDisplay = currentMessages[activeMessage]; //get the first message in the array
         int currentActorID =  messageToDisplay.actorID;
 
-        if (conversation == true){ //if max is talking to somebody, need to use connect another text bubble
+        if (conversation == true){ //if max is talking to somebody, need to connect another text bubble insecptor
 
             if (currentActorID == 0){
             messageText.text = messageToDisplay.message; //send it to messageText max's dialog
             textBubble.SetActive(true);
             textBubble1.SetActive(false);
-            
             }
 
             if (currentActorID == 1){
@@ -89,6 +87,19 @@ public class DialogManager : MonoBehaviour  //, IPointerClickHandler
             if (conversation == true){
                 textBubble1.SetActive(false);
             }
+
+            if (getItem != null){ //for level 3, deletes the item AFTER the dialog
+
+                hotBarItem.SetActive(true);
+                Destroy(getItem);
+                getItem = null;
+
+            }
+
+            if (winScreen != null){ //for level 3 shows winscreen AFTER the final dialog
+
+                winScreen.SetActive(true);
+            }
             
         }
     }
@@ -110,6 +121,9 @@ public class DialogManager : MonoBehaviour  //, IPointerClickHandler
 
     void OnMouseDown()
     {
-        NextMessage(); //if player clicks on text bubble, next message
+        if (isActive == true)
+        {
+            NextMessage(); //if player clicks on text bubble, next message
+        }
     }
 }

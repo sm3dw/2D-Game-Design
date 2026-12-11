@@ -23,26 +23,27 @@ public class ScanItems : MonoBehaviour
     {
         {
             Debug.Log(other.name + "has entered");
-            redScan.SetActive(true);
+            
 
             if (other.name == "balloonsItems"){
                 ballScan = true;
                 ballDialog.StartDialogue(); //max talking to themselves about the party items
+                redScan.SetActive(true);
             }
 
             if (other.name == "batStreamersItem"){
                 batScan = true;
                 batDialog.StartDialogue();
+                redScan.SetActive(true);
 
             }
 
             if (other.name == "pumpkinItem"){
                 pumpScan = true;
                 pumpDialog.StartDialogue();
+                redScan.SetActive(true);
 
             }
-            //beep
-            //marks the item as scanned
 
         }
     }

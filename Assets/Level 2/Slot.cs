@@ -22,6 +22,5 @@ public class Slot : MonoBehaviour
         //Debug.Log(other.name + "is staying");
         other.transform.position = transform.position; //snapping mechanism, snaps into the bowl
 
-
     }
 }

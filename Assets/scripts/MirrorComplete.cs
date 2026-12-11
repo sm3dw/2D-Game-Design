@@ -12,7 +12,6 @@ public class MirrorComplete : MonoBehaviour
     public GameObject shieldItem;
     public GameObject bladeItem;
 
-    public DialogTrigger itemMessage;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -27,7 +26,6 @@ public class MirrorComplete : MonoBehaviour
         {
 
             mirrorItem.SetActive(true);
-            itemMessage.StartDialogue(); //informs the player that they made a mirror
             frame.SetActive(false);
             frameItem.SetActive(false);
             hatItem.SetActive(false);

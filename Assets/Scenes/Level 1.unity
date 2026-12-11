@@ -380,8 +380,8 @@ Transform:
   m_GameObject: {fileID: 306935955}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.42120662, y: 0.48529342, z: 0}
-  m_LocalScale: {x: 4.9563317, y: 0.07122616, z: 1.5284925}
+  m_LocalPosition: {x: 0.2006, y: 0.4711, z: 0}
+  m_LocalScale: {x: 4.5152183, y: 0.042764183, z: 1.5284925}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 478370028}
@@ -511,7 +511,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4950948998388190553, guid: 72560743a9147dd4f8dc490140760a6b, type: 3}
+  m_Sprite: {fileID: 2006043030917104172, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -620,7 +620,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 4108320546373388523, guid: b95603535c0d9ea4fbbf052f65c4f5ed, type: 3}
+  m_Sprite: {fileID: -2055539290778825499, guid: 8e9e5b4ae4d6d4142823f77d96602b2f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1136,7 +1136,7 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4950948998388190553, guid: 72560743a9147dd4f8dc490140760a6b, type: 3}
+  m_Sprite: {fileID: 2006043030917104172, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1219,7 +1219,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.82, y: 1.03}
+    oldSize: {x: 0.96, y: 1.24}
     newSize: {x: 0.82, y: 1.03}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -1442,7 +1442,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5700121944365474537, guid: 6142f7846a94dcc46be17c2f0b1343fb, type: 3}
+  m_Sprite: {fileID: -291675164169760522, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1598,7 +1598,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 2370372912312412197, guid: abcd99987fb8364499ce6a896347d10a, type: 3}
+  m_Sprite: {fileID: -1735410651284560614, guid: 0d9769c632f97b347a060da3a4658e44, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1617,8 +1617,8 @@ Transform:
   m_GameObject: {fileID: 1078411874}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.64, z: 0}
-  m_LocalScale: {x: 0.7298537, y: 0.7298537, z: 0.7298537}
+  m_LocalPosition: {x: 0, y: 0.6735, z: 0}
+  m_LocalScale: {x: 0.7373172, y: 0.73540056, z: 0.7298537}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1850,6 +1850,7 @@ MonoBehaviour:
   posUpdate: 1
   slot: {fileID: 0}
   complete: 0
+  characterCollider: {fileID: 0}
 --- !u!212 &1143016647
 SpriteRenderer:
   serializedVersion: 2
@@ -2069,7 +2070,7 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1830452336257988794, guid: b8ede2fd913527449b1d5afa8d5c4a5a, type: 3}
+  m_Sprite: {fileID: 6862381387248759280, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2152,7 +2153,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.46, y: 1.42}
+    oldSize: {x: 1.5, y: 1.45}
     newSize: {x: 1.46, y: 1.42}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -2320,7 +2321,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1830452336257988794, guid: b8ede2fd913527449b1d5afa8d5c4a5a, type: 3}
+  m_Sprite: {fileID: 6862381387248759280, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2412,7 +2413,7 @@ SpriteRenderer:
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2506,8 +2507,8 @@ Transform:
   m_GameObject: {fileID: 1468102719}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.11550817, y: 1.6279943, z: 0}
-  m_LocalScale: {x: 4.9563317, y: -0.056036994, z: 1.5284925}
+  m_LocalPosition: {x: -0.0553, y: 1.36, z: 0}
+  m_LocalScale: {x: 4.6148405, y: -0.056036994, z: 1.5284925}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 478370028}
@@ -2595,7 +2596,7 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 4108320546373388523, guid: b95603535c0d9ea4fbbf052f65c4f5ed, type: 3}
+  m_Sprite: {fileID: -2055539290778825499, guid: 8e9e5b4ae4d6d4142823f77d96602b2f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2660,7 +2661,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 7.35, y: 9.44}
+    oldSize: {x: 5.91, y: 7.64}
     newSize: {x: 7.35, y: 9.44}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -2903,6 +2904,10 @@ MonoBehaviour:
   messages:
   - actorID: 0
     message: You've made a mirror
+  dialogManager: {fileID: 0}
+  textBubble1: {fileID: 0}
+  messageText1: {fileID: 0}
+  mFrame: {fileID: 0}
 --- !u!1 &1737257982
 GameObject:
   m_ObjectHideFlags: 0
@@ -3073,7 +3078,7 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5700121944365474537, guid: 6142f7846a94dcc46be17c2f0b1343fb, type: 3}
+  m_Sprite: {fileID: -291675164169760522, guid: 6364e2f59f258d94cac7ecfb398f53db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3092,7 +3097,7 @@ Transform:
   m_GameObject: {fileID: 1738351410}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.32, y: -1.28, z: 0}
+  m_LocalPosition: {x: 3.81, y: 3.5, z: 0}
   m_LocalScale: {x: 0.83192044, y: 0.86038697, z: 1.1619}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3156,7 +3161,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1.06}
+    oldSize: {x: 1.03, y: 1.08}
     newSize: {x: 1, y: 1.06}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -3190,8 +3195,8 @@ Transform:
   m_GameObject: {fileID: 1764641466}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.12599364, y: 2.7381384, z: 0}
-  m_LocalScale: {x: 4.9563317, y: 0.058197908, z: 1.5284925}
+  m_LocalPosition: {x: -0.0381, y: 2.14, z: 0}
+  m_LocalScale: {x: 4.7000895, y: 0.058197908, z: 1.5284925}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 478370028}
@@ -3304,12 +3309,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogManager
   messageText: {fileID: 1013476327}
   messageText1: {fileID: 577043140}
-  backgroundBox: {fileID: 0}
   textBubble: {fileID: 817508599}
   textBubble1: {fileID: 1661819432}
-  collider: {fileID: 0}
   isActive: 0
   conversation: 0
+  hotBarItem: {fileID: 0}
+  getItem: {fileID: 0}
+  winScreen: {fileID: 0}
 --- !u!61 &1781360917
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3384,6 +3390,10 @@ MonoBehaviour:
     message: "You\u2019re blocking the entrance."
   - actorID: 0
     message: Oh! Sorry!
+  dialogManager: {fileID: 1781360916}
+  textBubble1: {fileID: 1661819432}
+  messageText1: {fileID: 577043140}
+  mFrame: {fileID: 0}
 --- !u!114 &1781360921
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3511,6 +3521,10 @@ MonoBehaviour:
   - actorID: 1
     message: "You\u2019ve got everything? Okay, just ring them through and you can
       leave."
+  dialogManager: {fileID: 1781360916}
+  textBubble1: {fileID: 1661819432}
+  messageText1: {fileID: 577043140}
+  mFrame: {fileID: 0}
 --- !u!114 &1851905584
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3539,6 +3553,10 @@ MonoBehaviour:
   - actorID: 1
     message: You have a magnifying glass on your belt, maybe give that a shot before
       bothering me again.
+  dialogManager: {fileID: 1781360916}
+  textBubble1: {fileID: 1661819432}
+  messageText1: {fileID: 577043140}
+  mFrame: {fileID: 0}
 --- !u!1 &1961821296
 GameObject:
   m_ObjectHideFlags: 0

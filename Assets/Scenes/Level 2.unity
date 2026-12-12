@@ -2171,7 +2171,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 285, y: -211.43701}
+  m_AnchoredPosition: {x: 117.6, y: -147.2}
   m_SizeDelta: {x: 160, y: 26.123}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &789384983
@@ -4866,8 +4866,8 @@ SceneRoots:
   - {fileID: 1366994663}
   - {fileID: 1857268233}
   - {fileID: 1889942680}
-  - {fileID: 731327105}
   - {fileID: 31777025}
   - {fileID: 330798690}
   - {fileID: 440010050}
   - {fileID: 1780418052}
+  - {fileID: 731327105}

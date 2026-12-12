@@ -147,15 +147,15 @@ RectTransform:
   m_GameObject: {fileID: 26937016}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.4, y: 2.4, z: 2.4}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1.19, y: 1.19, z: 1.19}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1961821297}
   m_Father: {fileID: 1737257986}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 688, y: -487}
+  m_AnchoredPosition: {x: 86, y: -148}
   m_SizeDelta: {x: 160, y: 26.123}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &26937018
@@ -1180,7 +1180,7 @@ MonoBehaviour:
   ballLine: {fileID: 0}
   batLine: {fileID: 306935955}
   pumpLine: {fileID: 0}
-  itemMessage: {fileID: 0}
+  DialogManager: {fileID: 1781360916}
 --- !u!61 &690835071
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2114,7 +2114,7 @@ MonoBehaviour:
   ballLine: {fileID: 0}
   batLine: {fileID: 0}
   pumpLine: {fileID: 1468102719}
-  itemMessage: {fileID: 0}
+  DialogManager: {fileID: 1781360916}
 --- !u!61 &1293394041
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2956,7 +2956,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
@@ -3122,7 +3122,7 @@ MonoBehaviour:
   ballLine: {fileID: 1764641466}
   batLine: {fileID: 0}
   pumpLine: {fileID: 0}
-  itemMessage: {fileID: 0}
+  DialogManager: {fileID: 1781360916}
 --- !u!61 &1738351414
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -12,8 +12,7 @@ public class GetItemLevelOne : MonoBehaviour
     public GameObject batLine;
     public GameObject pumpLine;
 
-
-    public DialogTrigger itemMessage;
+    public DialogManager DialogManager;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -30,30 +29,26 @@ public class GetItemLevelOne : MonoBehaviour
     }
 
     void OnMouseDown()
-    {
-        if (shoppingListZoomed.activeSelf == false){
+    { //when player isnt looking at shopping list and when dialog is off
+        if (shoppingListZoomed.activeSelf == false && DialogManager.isActive == false){ 
 
             switch(gameObject.name)
                 {
                     case "batstreamers":
                         batstreamersItem.SetActive(true);
                         batLine.SetActive(true); //cross out item on the shopping list
-                    
-                        //itemMessage.StartDialogue(); //triggers message to inform player
+
 
                         break;
                     case "pumpkin":
                         pumpkinItem.SetActive(true);
                         pumpLine.SetActive(true);
 
-                        //itemMessage.StartDialogue(); //triggers message to inform player
                         break;
 
                     case "balloons":
                         balloonsItem.SetActive(true);
                         ballLine.SetActive(true);
-
-                        //itemMessage.StartDialogue(); //triggers message to inform player
 
                         break;
                 }

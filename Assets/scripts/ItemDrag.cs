@@ -10,6 +10,8 @@ public class ItemDrag : MonoBehaviour
     public Collider2D characterCollider;
     //public Collider2D itemCollider;
 
+    public VampireFound vampireFound;
+
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -44,6 +46,11 @@ public class ItemDrag : MonoBehaviour
     void OnMouseDown()
     {
         Debug.Log("Clicked: " + gameObject.name);
+
+        if(vampireFound != null){
+            Debug.Log("checking garlic bread click");
+            vampireFound.checkGarlicBreadClick(); //checks if garlic bread is in the bunny collider before turning it off
+        }
 
         if(itemid==1)
         {

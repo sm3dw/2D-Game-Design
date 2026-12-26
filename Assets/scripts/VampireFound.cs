@@ -11,6 +11,8 @@ public class VampireFound : MonoBehaviour
 
     public DialogTrigger winMessage;
     public DialogManager dialogManager;
+
+    public bool garlicBreadComplete = false;
     
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -27,6 +29,28 @@ public class VampireFound : MonoBehaviour
             mirrorWasActivied = true; //if the mirror was once activited, vampire can still be found, even if mirrorItem isnt currently active
         }
 
+        // if (garlicBreadComplete && Input.GetMouseButtonDown(0) && mirrorWasActivied){
+
+        //     Debug.Log("Update detected click");
+
+
+        //     dialogManager.winScreen = winScreen;
+        //     winMessage.StartDialogue();
+
+        //     mirrorWasActivied = false;
+        // }
+    }
+
+    public void checkGarlicBreadClick(){
+
+        if (garlicBreadComplete && mirrorWasActivied){
+
+
+            dialogManager.winScreen = winScreen;
+            winMessage.StartDialogue();
+
+            //mirrorWasActivied = false;
+        }
 
     }
 
@@ -40,14 +64,24 @@ public class VampireFound : MonoBehaviour
 
         if (other == garlicBreadZoomed){ // when garlic bread is in the bunny collider
 
-            if(Input.GetMouseButtonDown(0) && mirrorWasActivied){ // when click happens in the bunny collider
+           garlicBreadComplete = true;
 
-                dialogManager.winScreen = winScreen;
-                winMessage.StartDialogue(); 
-                mirrorWasActivied = false; //so the conversation doesnt start again
+        }
+    }
 
-            }
+    void OnTriggerExit2D(Collider2D other){
+
+        Debug.Log(other.name + "is exiting");
+
+        if (other == garlicBreadZoomed){ // when garlic bread is in the bunny collider
+
+           garlicBreadComplete = false;
+
         }
 
     }
+
+
+
 }
+
